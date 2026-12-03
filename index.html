@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172849"><title>Mo Converter | محوّل الملفات</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script defer src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="{{ url_for('index') }}"><span class="brand-mark">M</span><span>Mo <b>Converter</b><small>محوّل ملفاتك الذكي</small></span></a>
+      <div class="side-label">مساحة العمل</div>
+      <button class="nav-item active" data-nav="all"><span>▦</span> كل الأدوات <span class="nav-count">١١</span></button>
+      <div class="side-label tools-label">الأدوات</div>
+      <nav id="tool-nav" aria-label="أدوات التحويل"></nav>
+      <div class="sidebar-bottom"><div class="privacy-icon">✦</div><b>خصوصيتك أولًا</b><p>تُعالج الملفات مؤقتًا وتُحذف تلقائيًا بعد التحويل.</p><a href="{{ url_for('about') }}">اعرف المزيد عن Mo Converter ←</a></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><div class="breadcrumb">مساحة العمل <span>/</span> <b id="crumb">كل الأدوات</b></div><div class="top-actions"><span class="secure"><i></i> معالجة آمنة</span><a class="avatar" href="{{ url_for('about') }}" aria-label="عن الموقع">MC</a></div></header>
+      <section class="welcome"><div><div class="eyebrow"><span></span> تحويل أسهل، إنجاز أسرع</div><h1>ماذا تريد أن <em>تحوّل</em> اليوم؟</h1><p>أدواتك الأساسية للملفات في مكان واحد. اختر أداة وابدأ خلال ثوانٍ.</p></div><div class="welcome-art" aria-hidden="true"><div class="art-circle"><span>PDF</span><span>DOC</span><span>IMG</span><b>↗</b></div></div></section>
+      <section class="workspace">
+        <div class="section-heading"><div><h2>أدوات التحويل</h2><p>اختر الأداة المناسبة لملفك</p></div><label class="search-box"><span>⌕</span><input id="tool-search" placeholder="ابحث عن أداة..." aria-label="ابحث عن أداة"></label></div>
+        <div id="tool-grid" class="tool-grid"></div>
+        <section class="converter-panel hidden" id="converter-panel" aria-live="polite">
+          <div class="panel-heading"><div class="tool-symbol" id="panel-icon"></div><div><h2 id="panel-title"></h2><p id="panel-description"></p></div><button class="close-panel" id="close-panel" aria-label="إغلاق">×</button></div>
+          <form id="convert-form">
+            <div class="options-row" id="options-row"></div>
+            <div class="dropzone" id="dropzone" tabindex="0"><input id="file-input" type="file" hidden><div class="upload-icon">↑</div><strong>اسحب ملفاتك وأفلتها هنا</strong><span>أو</span><button type="button" class="select-button" id="select-files">اختر الملفات</button><small id="file-hint">الحد الأقصى 50 ميغابايت لكل ملف</small></div>
+            <div id="file-list" class="file-list"></div>
+            <div class="progress-wrap hidden" id="progress-wrap"><div><span id="progress-label">جارٍ تجهيز ملفاتك...</span><span id="progress-percent">0%</span></div><div class="progress-track"><span id="progress-bar"></span></div></div>
+            <div class="form-footer"><div class="status" id="status-message" role="status"></div><button class="convert-button" type="submit" id="convert-button"><span>تحويل الآن</span><b>←</b></button></div>
+          </form>
+        </section>
+      </section>
+      <footer><span>© 2026 Mo Converter</span><span>صُمم ليجعل تحويل الملفات أبسط <b>♥</b></span></footer>
+    </main>
+  </div>
+</body>
+</html>
+
