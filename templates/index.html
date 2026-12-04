@@ -1,20 +1,50 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
+
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172849"><title>Mo Converter | محوّل الملفات</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172849">
+
+  <title>Mo Converter | محوّل الملفات</title>
+
+  <meta name="description" content="MO Converter - محوّل ملفات مجاني أونلاين لتحويل PDF وWord والصور بسهولة.">
+
+  <!-- Website Favicon -->
+  <link rel="icon" type="image/png"
+        href="{{ url_for('static', filename='favicon.png') }}">
+
+  <!-- Social Media Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mo Converter | محوّل الملفات">
+  <meta property="og:description" content="حوّل ملفاتك بسهولة باستخدام MO Converter.">
+  <meta property="og:url" content="https://mo-converter.onrender.com/">
+  <meta property="og:image" content="https://mo-converter.onrender.com/static/preview.png">
+
+  <!-- CSS -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <!-- JavaScript -->
   <script defer src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+  <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8590326006458979"
      crossorigin="anonymous"></script>
+
+  <!-- Google Tag Manager -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BLLGZTS"></script>
+
   <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-  <meta name="google-site-verification" content="FVjHIa0nUTCdUt3xmYLaJ6l_7HG7spHM8iflM3RUQRA" />
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+
+  <!-- Google Search Console Verification -->
+  <meta name="google-site-verification" content="FVjHIa0nUTCdUt3xmYLaJ6l_7HG7spHM8iflM3RUQRA">
+
 </head>
+
 <body>
   <div class="app-shell">
     <aside class="sidebar">
