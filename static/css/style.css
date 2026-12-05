@@ -47,67 +47,43 @@ footer{color:#aeb9cb}
 .about-card{box-shadow:var(--shadow)}
 
 
-/* Developer Card */
 .developer-card {
-    max-width: 420px;
-    margin: 60px auto 25px;
-    padding: 30px 20px;
+    width: fit-content;
+    max-width: calc(100% - 30px);
+    margin: 35px auto 20px;
+    padding: 18px 30px;
     text-align: center;
-    background: linear-gradient(145deg, #172849, #203c68);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 18px;
+    background: #172849;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 14px;
     color: white;
-    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
-}
-
-.developer-icon {
-    font-size: 28px;
-    color: #65aaff;
-    margin-bottom: 12px;
-}
-
-.developer-label {
-    font-size: 11px;
-    letter-spacing: 3px;
-    color: #8ebcff;
-}
-
-.developer-card h2 {
-    margin: 10px 0;
-    font-size: 25px;
 }
 
 .developer-card p {
-    color: #c4d3e9;
-    font-size: 14px;
+    margin: 0;
+    color: #a9bddb;
+    font-size: 13px;
 }
 
-.developer-message {
-    margin: 20px 0;
+.developer-card h3 {
+    margin: 7px 0 15px;
+    font-size: 20px;
 }
 
-.developer-button {
+.developer-card a {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    gap: 10px;
-    padding: 13px 24px;
+    padding: 11px 18px;
+    border-radius: 9px;
     background: #25D366;
     color: white;
     text-decoration: none;
-    border-radius: 10px;
     font-weight: bold;
-    transition: 0.3s;
+    transition: .3s;
 }
 
-.developer-button:hover {
-    background: #1da851;
-    transform: translateY(-3px);
+.developer-card a:hover {
+    transform: translateY(-2px);
 }
-
-@media (max-width: 480px) {
-    .developer-card {
-        margin: 35px 15px 20px;
-    }
 }
 
