@@ -70,22 +70,7 @@ footer{color:#aeb9cb}
     font-size: 20px;
 }
 
-.developer-card a {
-    display: inline-flex;
-    align-items: center;
-    padding: 11px 18px;
-    border-radius: 9px;
-    background: #25D366;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    transition: .3s;
-}
 
-.developer-card a:hover {
-    transform: translateY(-2px);
-}
-}
 
 
 .btn {
