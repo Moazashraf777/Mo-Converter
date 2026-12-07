@@ -1,5 +1,6 @@
 """Mo Converter: local Flask app for common image, PDF and DOCX tasks."""
 from __future__ import annotations
+from flask import Response
 
 import io
 import os
@@ -38,6 +39,16 @@ TOOL_OUTPUT_NAMES = {
 app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = MAX_REQUEST_BYTES
 Image.MAX_IMAGE_PIXELS = 40_000_000
+
+
+@app.route('/robots.txt')
+def robots_txt():
+    content = """User-agent: *
+Allow: /
+"""
+    return Response(content, mimetype='text/plain')
+
+
 
 
 def clear_runtime_folders() -> None:
